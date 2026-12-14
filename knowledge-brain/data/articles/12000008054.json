@@ -1,0 +1,19 @@
+{
+    "title": "Member Leads » Lead Settings » Direct Matches",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008054-member-leads-lead-settings-direct-matches",
+    "content": "Member Leads » Lead Settings » Direct Matches\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000008054\nA direct lead is a lead submitted from a member's profile or posts, for example through the contact form on a member's listing. The\nDirect Matches\nsettings decide whether that member receives the lead right away and what they receive.\nOpen the Direct Matches Settings\nNavigate to\nInteractions » Member Leads\n(1).\nClick\nLead Settings\n(2) at the top of the page.\nIn the Lead Settings drawer, click\nDirect Matches\nunder\nLead Rules\nin the side menu.\nWith the\nAutomatic Lead Matching\nadd-on, the drawer has a\nGeneral\nand a\nLead Rules\ntab: open\nLead Rules\n, click\nEdit\nbeside the rule (the\nMain Rule\nis the default) and then click\nDirect Matches\n. Each rule can have its own Direct Matches settings.\nAvailable Settings\nMembers Receive Direct Leads Immediately\n: When enabled, leads submitted from a member's profile or posts go directly to that member. When disabled, the website admin matches them manually from the lead's\nFind Matches\ntab.\nSet Lead Match Status As\n:\nMatched Lead\n: Shows the member only a preview of the lead. The member must accept or purchase the lead to see the full details.\nAccepted Lead\n: Accepts the lead for the member automatically, giving them the full lead details right away. An accepted lead counts toward\nMaximum Accepted Matches\n.\nEmail Notification Sent to Member\n:\nLead Preview\n: Sends part of the lead, leaving out the visitor's contact details (email and phone number). The member accepts or purchases the lead on the website to see everything.\nComplete Lead\n: Sends the full lead to the member right away.\nRecommended: use\nLead Preview\nto follow lead management best practices.\nBelow the two options, choose the email template sent to the member, and tick\nSend copy of email to Admin email address(es)\nto also send the member's email to the admin email address.\nClick\nSave\nat the top of the drawer to keep the changes.\nWhere Members See Their Leads\nWhen a member logs in to their account, new leads are listed under\nManage Leads\n(1) in the account menu. The\nManage Leads\npage (2) shows each lead with its status, and\nView More\nopens the lead to accept or decline it.\nAdditional Information:\n»\nLeads » Lead Emails\n»\nPurchasing Leads\n»\nHow to Match a Lead » Member Contact Form",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165067/original/4Cy9CiqsA99hskbKepMDpM7m0-azFcY2AQ.png?1794260424",
+            "description": "The Member Leads page with Member Leads in the Interactions menu numbered 1 and the Lead Settings button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165063/original/qxHTVD_ibkqr8V9OpFaQYI0qUznKP1KW6w.png?1794260421",
+            "description": "The Main Rule Direct Matches section with Members Receive Direct Leads Immediately, Set Lead Match Status As and Email Notification Sent to Member numbered 1 to 3."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165066/original/80xOLiVuiqzUvc-l5Pku-WFjdwEqdKZz4g.png?1794260422",
+            "description": "A member account with Manage Leads in the account menu numbered 1 and the Manage Leads table of matched leads numbered 2."
+        }
+    ]
+}

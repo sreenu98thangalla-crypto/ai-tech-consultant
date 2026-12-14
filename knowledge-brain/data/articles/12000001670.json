@@ -1,0 +1,35 @@
+{
+    "title": "How to Post a Community Article",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000001670-how-to-post-a-community-article",
+    "content": "How to Post a Community Article\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000001670\nTo post a community Article, access the Member Dashboard, on the left sidebar find the Community Article post type. Click on it to add a new post.\nIMPORTANT:\nIf the Community Articles option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Community Article.\n3.\nSelect the Category of the Community Article. To learn how, please visit\nHERE\n.\n4.\nEnter keywords that apply. Separate with comma.\n5.\nAdd an image to the article with\nUpload Image\nor\nStock Photos\n. A photo already used on one of the member's other posts can be reused with the\nChoose From My Images\nbutton, which uses the same image file instead of uploading a second copy. It lists only photos from the member's own posts (the newest 60), not files in the Media Manager, and it shows only when the member has a photo on another post.\n6.\nAdd content to the article, use the editor to give it the desired styling and structure.\nOnce the Community Article has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nbutton to View, Edit, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nCommunity Articles: Will show all the articles and display the amount of articles in the account.\n2.\nAdd a New Community Article: Click to add a new article. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (First), Updated (Last), Start Date (First), Start Date (Last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all articles that contain it.\nLastly, all  Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com\n/articles\nRelated Article:\nHow to Post Images On WYSIWYG Editors\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963698/original/K8tSolj8cAv4ajPrV6oJTmewHp47jApXuA.png?1795630189",
+            "description": "A member's Articles page with Articles in the dashboard sidebar numbered 1 and the New Article button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963699/original/tpI7Al8DyNTHTEGSCLbZQ2V1-cK6pqQqLQ.png?1795630190",
+            "description": "The article form's photo box with the Choose From My Images button outlined below Upload Image and Stock Photos."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963678/original/JVGuee4isxcxAacreql7ihaBOv3FRbZ2SQ.png?1795630176",
+            "description": "The new article form with each field numbered to match the steps, including the photo box with Choose From My Images."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963696/original/_DWDo6Ugnrn94NMm3RuIbVy-jtUqYeSvUA.png?1795630186",
+            "description": "A article in the member's Articles list with its status and view count outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963676/original/Wq6Cmv4t8Hp3Bfp5JUjXjINk4wZDo5lWQQ.png?1795630174",
+            "description": "The Actions menu of a article open, showing View Post, Edit Post, Clone Post and Delete."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963689/original/hQtbcI57GjAbdm7xvxC4YKcU66N8lZ8jaw.png?1795630180",
+            "description": "The member's Articles list with the tab, New Article, entries per page, sort order, status filter and keyword filter numbered 1 to 6."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963700/original/NPWtfhAZKREH304Hk2ray8r7c1okL0L5SQ.png?1795630192",
+            "description": "The public Articles search results page with the /articles address outlined."
+        }
+    ]
+}

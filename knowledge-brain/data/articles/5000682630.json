@@ -1,0 +1,19 @@
+{
+    "title": "Approving Member Reviews from the Admin",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682630-approving-member-reviews-from-the-admin",
+    "content": "Approving Member Reviews from the Admin\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682630\nWhen a review is submitted, it can be approved by the member who received it, by a site administrator, or both, depending on the membership plan's review settings. See\nSetting Up How Member Reviews Are Approved On The Website\n.\nManaging Reviews From the Member Dashboard\nWhen members can accept and delete their reviews, they get a notification about a new review and can log in to their account to handle it. On the\nManage Reviews\npage of the member dashboard, a new review shows two buttons:\nAccept\npublishes the review on the member's listing.\nDelete\nerases the review.\nThis lets members manage their own online reputation.\nManaging Reviews From the Admin Area\nAdministrators manage every review on the website from\nInteractions » Member Reviews\n. The number next to\nMember Reviews\nin the menu counts the reviews waiting for a decision: reviews that are\nPending\n(waiting for the member) or in\nAdmin Review\n(waiting for an administrator).\nTo see only those reviews, pick\nAdmin Review\nor\nPending\nin the status filter above the list.\nApproving or Declining One Review\nClick the status of the review in the list, EG\nPending\nor\nAdmin Review\n.\nChoose the new status:\nAccepted\npublishes the review,\nDeclined\nkeeps it off the website.\nThe\nChange Review Status\nwindow opens. When the new status is\nAccepted\n, choose who gets an email about the change in\nSend email notifications?\n:\nDo not send email notifications\nEmail member about this update\nEmail reviewer about this update\nEmail member and reviewer about this update\nClick\nUpdate Status\n.\nThe status can also be changed inside the review itself: click the review's title to open its details, pick the new status in\nReview Status\n, and click\nSave\n.\nChanging the Status of Several Reviews\nTo change many reviews at once, tick the box at the start of each review (or the box in the header row to select the whole page), choose\nChange Status\nin\nSelect Action\nand click\nApply\n. The same status and email choices apply to every selected review.\nMore about the Member Reviews page:\nInteractions » Member Reviews\n.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187052211/original/2xN1rM7AIHnw1aINLlO06aXPqGj7zUirUA.png?1792461883",
+            "description": "Member dashboard Manage Reviews page with the Accept and Delete buttons on a new review."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187052212/original/7wm1ghYRyIY60_hbE8tMJzXp9fCE6UMrVQ.png?1792461885",
+            "description": "Change Review Status window with Accepted selected and the Send email notifications? choice highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187052213/original/NKq84v72ztjhqWFYY9kkC6FMweq8dwMCzA.png?1792461886",
+            "description": "Two reviews selected, with the bar showing 2 selected, Cancel, Select Action and Apply highlighted."
+        }
+    ]
+}

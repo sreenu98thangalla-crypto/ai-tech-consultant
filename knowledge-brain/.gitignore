@@ -1,0 +1,7 @@
+# Generated Inbox Agent data
+inbox-agent/approval_tracking.json
+inbox-agent/email_drafts.json
+inbox-agent/human_feedback.jsonl
+
+# Generated Knowledge Brain escalation data
+knowledge-brain/data/escalations.jsonl

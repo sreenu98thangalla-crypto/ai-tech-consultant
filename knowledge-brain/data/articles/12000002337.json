@@ -1,0 +1,35 @@
+{
+    "title": "How to Post a Job Offer",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002337-how-to-post-a-job-offer",
+    "content": "How to Post a Job Offer\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002337\nTo post a job, access the Member Dashboard. On the left sidebar find the Job Listing  post type, click on it to make a new post.\nIMPORTANT:\nIf the Job Listings is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Job Post.\n3.\nAdd an image to the Job Post with\nUpload Image\nor\nStock Photos\n. A photo already used on one of the member's other posts can be reused with the\nChoose From My Images\nbutton, which uses the same image file instead of uploading a second copy. It lists only photos from the member's own posts (the newest 60), not files in the Media Manager, and it shows only when the member has a photo on another post.\n4.\nEnter the Company Name.\n5.\nSelect the Category for the Job post.\n6.\nChoose the start date of the job post.\n7.\nEnter the Yearly Salary.\n8.\nSelect the Employment Type.\n9.\nAdd the address of the Workplace.\n10.\nThe Complete address will be auto-populated by typing it in point #9.\n11.\nEnter keywords that apply to the post, separate them with a comma.\n12.\nAdd an External Link, if necessary.\n13.\nEnter the Description of the Job Post.\nOnce the Job Listing post has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nButton to View, Edit, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nJob Listings: Will show all the job listings and display the amount of job listings in the account.\n2.\nAdd a Job Listing: Click to add a job listing. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (First), Updated (Last), Start Date (First), Start Date (Last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all job listings that contain it.\nLastly, all Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com\n/jobs\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963764/original/55aR83-e25EFXx0E1WIN5CMlc-2PNwXqwg.png?1795630238",
+            "description": "A member's Job Openings page with Job Openings in the dashboard sidebar numbered 1 and the New Job Opening button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963765/original/DZwFWbepNow7DHZ7WzSyvkh3ZAqx4x6sEg.png?1795630240",
+            "description": "The job form's photo box with the Choose From My Images button outlined below Upload Image and Stock Photos."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963746/original/p8IW2hyF2dAVyW1nWm_4fw3zKroTcEfw4Q.png?1795630231",
+            "description": "The new job form with each field numbered to match the steps, including the photo box with Choose From My Images."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963763/original/6NAi245FpoLC88kUy2EcmO8uKfs4SVBVhg.png?1795630236",
+            "description": "A job in the member's Job Openings list with its status and view count outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963733/original/9m1FqE2b5EamFCVkfN3Hpg4DqwmIlII09w.png?1795630229",
+            "description": "The Actions menu of a job open, showing View Post, Edit Post, Clone Post and Delete."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963759/original/syTzdDf12WWf7tFftBAubL7Xpka20mVfmw.png?1795630235",
+            "description": "The member's Job Openings list with the tab, New Job Opening, entries per page, sort order, status filter and keyword filter numbered 1 to 6."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963772/original/l95tbRNTmbKFUxDZsqwyS80bqYnxQHDN9Q.png?1795630242",
+            "description": "The public Job Openings search results page with the /jobs address outlined."
+        }
+    ]
+}

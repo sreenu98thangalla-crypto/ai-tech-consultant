@@ -1,0 +1,59 @@
+{
+    "title": "Unsubscribing from the Newsletter",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000003210-unsubscribing-from-the-newsletter",
+    "content": "Unsubscribing from the Newsletter\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000003210\nEvery email sent through the Brilliant Directories platform must include a link that allows recipients to opt out of the website's mailing list. When this link is clicked, the email recipient will be directed to the website with the \"/unsubscribed\" extension appended to the URL.\nFor instance, find this link at\nhttps://www.demobootstrap.com/unsubscribed\n.\nWhen the recipient clicks\nUnsubscribe Now\n, the address is added to the website's Unsubscribe List and stops receiving emails from the website.\nImportant Note\nA parameter is added to the hashed version of the email address it was sent to. When the user clicks on the link\nand enters the email address into the unsubscribe form, it will only process the request if the parameter is in the URL of the page it is submitted from and matches the email address submitted in the unsubscribe form.\nOne-Click Unsubscribe From Mail Apps\nNewsletters sent from the website also carry the standard one-click unsubscribe header. Mail apps such as Gmail and Apple Mail can use it to show an\nUnsubscribe\nbutton at the top of the message.\nWhen the recipient clicks that button, the mail app sends the request straight to the website and the address is added to the website's Unsubscribe List automatically. The recipient does not open the Unsubscribed page or fill in a form, and the request does not arrive in the site owner's own mailbox.\nAn address added this way appears in the Unsubscribe List like one added through the Unsubscribed page, with the website name followed by \"email\" in the\nWebsite\ncolumn:\nUnsubscribe List\nEach email that is added to the unsubscribe list will show in the View Contacts:\nGo to\nEmails\nClick on\nView Contacts\nSelect\nView Unsubscribe List\nfrom the \"\nContact List Actions\n\" dropdown\nThe\nView Unsubscribe List\noption is shown only to admins whose admin role includes the\nUnsubscribe List\npermission (in the Emails group of permissions).\nSort Order Filters\nIt is possible to sort unsubscribes by using the Sort Order Filter, the options are:\nOrder by Newest First\nOrder by Oldest First\nExport Unsubscribe Contacts\nTo export the Unsubscribe List, hover over\nUnsubscribe Actions\nand select\nExport Unsubscribers\n.\nImportant Note\nThis functionality is part of the Export Member Data add-on:\nExport Member Data\nManually Unsubscribe Emails\nTo manually add an email address to the Unsubscribe List, hover over\nUnsubscribe Actions\nand select\nAdd Unsubscriber\n.\nInsert the email address into the\nValid Email Address\nfield (click\n+ Add Another\nto add more than one), then click the\nAdd Email Addresses\nbutton.\nPlease note:\nThis will not remove the email from the mailing list. If someone that is tagged as a silver member, they will still show on the silver member email list. By being added to the unsubscribe list, the newly unsubscribed member will be skipped at the time the email campaign gets sent out.\nResubscribe Members\nIf a user has previously unsubscribed but later wants to start receiving website updates again, follow these steps:\nGo to\nEmails\nClick on\nView Contacts\nSelect\nView Unsubscribe List\nfrom the \"\nContact List Actions\n\" dropdown\nTick the box next to the email address\nChoose\nDelete Selected\nfrom the\nBulk Actions\ndropdown and click\nApply\nClick\nYes, continue\nto confirm\nThis will remove them from the unsubscribe list, allowing them to receive emails again if they're included in any active mailing lists.\nEdit the Unsubscribed Webpage\nTo make changes to the Unsubscribed Webpage, go to\nMy Content\n>>\nWeb Page Builder\n, search for \"Unsubscribed\" and click\nEdit\non the\nUnsubscribed Page\n:\n>>\nEverything About Froala WYSIWYG Text Editor\nIf the page is not available, navigate to the\nDashboard\nand look for the\nINSTALL NEW UPDATES\nmodule in the\nSupport & Help\nsection.\nClick on \"\nCheck For Updates\n\" and locate the\nEmail Unsubscribed Page Installer\nand click the \"\nInstall\n\" button:",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180355575/original/6cgpZc1sXFxZGdd1BXWqTn4L4KQMhqbeUQ.png?1781304196",
+            "description": "A newsletter opened in Gmail, with an arrow pointing to the Update Email Preferences link in the email footer."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610253/original/XpXFfb7NSIx6UrOgFlEUnrmchdJ8_UGLkg.png?1795021980",
+            "description": "The website's Unsubscribed page after the form is submitted, with the message that the email address is now removed from this mailing list highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610248/original/h6PmofX76KZH5QvmKYNuzVSapHG8GLRJvA.png?1795021975",
+            "description": "The Unsubscribe List with a newly added address highlighted, showing the website name followed by email in the Website column after a mail app's Unsubscribe button was used."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610255/original/0bmDpCsc7vsza_p2KVdE1s9HqcBkAx142A.png?1795021984",
+            "description": "The View Contacts page with View Contacts highlighted in the Emails menu and the Contact List Actions dropdown open to show View Unsubscribe List."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610250/original/5i5T93knGRFeGzYdmBigt80I4e5o2dO5aA.png?1795021976",
+            "description": "The Unsubscribe List page showing the unsubscribed addresses with their website and date."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610252/original/lq4gAESZAXmrUUXmE_fYyX-N_hXIf_an0g.png?1795021978",
+            "description": "The Unsubscribe List with the sort order dropdown, set to Order by Newest First, highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610246/original/RFWG2-dRi1E6GKBBt-Egjn2q0LuQkJY-1Q.png?1795021972",
+            "description": "The Unsubscribe Actions menu open on the Unsubscribe List with Export Unsubscribers highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610244/original/HtgMXDVtfGaY43fKRmDRS7fH9Wq1J0xiOA.png?1795021970",
+            "description": "The Unsubscribe Actions menu open on the Unsubscribe List with Add Unsubscriber highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610242/original/flHdZlSgbliQp0zOwT39ZkcjfZYdnhIoaA.png?1795021968",
+            "description": "The Add Unsubscriber window with the Valid Email Address field and the Add Email Addresses button highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610254/original/oKdLjJzvXQUSc7Ql7UwU_fvVNl7dvflfXA.png?1795021982",
+            "description": "The View Contacts page with View Contacts highlighted in the Emails menu and the Contact List Actions dropdown open to show View Unsubscribe List."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610247/original/hM3bbVBnf4GX-FrCVFgRpAjqwlry-71o_g.png?1795021973",
+            "description": "The Unsubscribe List with one address ticked and Delete Selected chosen in the Bulk Actions dropdown next to the Apply button."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610258/original/qGW6Wh5WKRYS88hbQUnTnTFO1QEunPr2cw.png?1795021985",
+            "description": "The Web Page Builder filtered by the word Unsubscribed, with Web Page Builder in the menu, the search box and the Edit button for the Unsubscribed Page highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188610243/original/Ex3TY0iEuetmHXKJEl172lRS8r4e9n2Jhg.png?1795021969",
+            "description": "The INSTALL NEW UPDATES card in the Support & Help section of the admin dashboard, with the Check For Updates button highlighted."
+        }
+    ]
+}

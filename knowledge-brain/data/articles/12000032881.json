@@ -1,0 +1,139 @@
+{
+    "title": "Easy Coupon Codes",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000032881-easy-coupon-codes",
+    "content": "Easy Coupon Codes\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000032881\nOverview\nWant to generate more revenue and grow the website community? The Easy Coupon Codes add-on is an incredibly simple way to give members additional discounts when signing up to the website.\nProvide the members with percentage-based and dollar-value discount codes and track the usage of all of the active coupon codes. Coupons can even be created with set start and expiration dates!\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nEasy Coupon Codes\nWhat can be done with this add-on?\nTrack usage to see which codes are converting best.\nCreate marketing campaigns with coupon code discounts.\nIncrease the reach by distributing coupon codes to affiliate marketers.\nIncrease member signups by motivating them to save money using coupon codes.\nPromote the discount codes on coupon sharing websites to increase online visibility.\nUse coupon codes for member upgrades. Free to Paid or Paid --> Paid Memberships.\nUse coupons for one-time purchase as well such as: leads, pay per post, and digital products.\nMembership plans, choose if it will only work with certain billing cycles: monthly, yearly, semi-annually etc.\nEnabling the Add-On\nThe coupon codes add-on is found in the admin, under\nFinance » Coupon Codes\n:\nNOTE:\nThis tab will appear only if the Coupon codes add-on is active or if the VIP Add-Ons are enabled on the website.\nThe status menu (Show All by default) filters the list to\nActive\nor\nExpired\ncoupons, or back to\nShow All\n:\nTo create a coupon, click on the \"\nNew Coupon Code\n\" button at the top right:\nIt will open the \"\nAdd Coupon Code\n\" form:\nEnter Coupon Code\nAdd the name of the coupon:\nFor example: If it is a Facebook promo code with a 20% off, we do recommend to use a word and number that specify what it is for.\nType of Discount\nThere are 3 types of discounts:\nPercentage Discount\n:\nEx.10% off, 30% off, 50%.\nFixed Value\n:\n$10 discount, $30 discount, $50 discount, $95 discount.\nPrice Override\n:\nThe amount entered will override the membership price.\nEnter Value of Discount\nIn this field, type the percentage, value or new price for the coupon. This will work with the type of discount that was selected in the\nType of Discount\nsetting.\n** For percent-based discounts, enter value between 0 and 100. **\nMaximum Uses\nEnter\n0\nto allow unlimited uses. A number greater than 0 limits how many times the code can be used. Every order placed with the code counts as a use as soon as it is placed, including a free-trial signup that has not been paid yet.\nEG to allow only 5 people to use the coupon, enter\n5\n. After the 5th use, the code is no longer accepted at checkout.\nWhen a Code Stops Working During an Upgrade\nA coupon code is checked again when the member submits the order. On an upgrade, if the code has expired, has reached its\nMaximum Uses\n(EG another member used the last use first) or no longer applies to the chosen plan or billing cycle, the upgrade is not completed. The member sees the message\nInvalid or expired promo code.\n, nothing is charged and the member stays on the current plan. The order summary can still show the discounted total behind the message, so the member removes the code (or enters a valid one) and submits the order again.\nCoupon Code Start Date\nThe start date will only apply for Coupons. So leave it blank and the coupon can be used right away. If a date is added, the coupon can be used starting at 12:00 am on that date, in your website's time zone.\nNOTE\n: This setting\ndoes not\ncontrol the start date of the order itself. **\nExpiration Date\nThe expiration date will only apply for Coupons. If this setting is left blank the coupon will not expire. If a date is added, the coupon stops working at 12:00 am on that date, in your website's time zone, so the last day it can be used is the day before. For example, to offer a price through January 31, set the Expiration Date to February 1.\nNOTE\n: This setting\ndoes not\ncontrol the expiration date of the order itself. **\nWhat Can This Code Be Used For?\nThere are 4 options:\nSign Ups & Upgrades\nSelect which paid plans and billing cycles this code works with.\nLead Purchases\nSelect which plans can use this code for lead purchases.\nDigital Products\nSelect which plans can use this code for digital product purchases.\nPay-Per-Post\nSelect which plans can use this code for pay-per-post purchases, per post type.\nFor one-time purchases, the member clicks\nHave a Promo Code?\nin the\nReview Order\nwindow, enters the code and clicks\nApply\n. The discount shows as\nPromo Discount\nin the order total:\nWhen Can This Code Be Used?\nChoose\nSign Ups & Upgrades\n,\nNew Sign Ups Only\nor\nUpgrades Only\n. Upgrades cover both Free to Paid and Paid to Paid membership changes.\nKeep in mind that existing members cannot use codes that are only for NEW SIGN UPS.\nApply to Recurring Payments?\nIf\nYES\n, applies a discount to all recurring payments.\nIf\nNO\n, only applies a discount to the first payment.\nExample:\nTo give them a permanent discount of 30%, choose:\nY\nes\n.\nTo apply the discount only for the first payment, choose:\nNo\n.\nNOTE:\nThere is no way to give them 2 months off when the system takes the payments automatically.\nIf the admin wants to do something like it should be done manually. The order will need to be stopped after the 2nd month and then a new order will need to be created with the full price.\nRequire Credit Card When $0.00?\nIf set to\nYES\n(\nYES - Require Card\n), the credit card fields still show when the code brings the checkout total to 0.00:\nIf set to\nNO\n(\nNO - Hide Credit Card Fields\n), the credit card fields are hidden when the code brings the checkout total to 0.00, so the signup completes without billing information.\nSelect Billing Cycles This Code Will Work With:\nSelect Membership Plans This Code Will Work With:\nIn this section, select the Membership plans that the coupon code to work with.\nIf the coupon code needs to work with ALL products, leave all UNCHECKED.\nIf the coupon code needs to ONLY work with one of them, please check it.\nInternal Admin Notes\nIn this section, add any notes related to the coupon.\nEx: 30% OFF Facebook Code.\nAdding the Coupon in the URL\nIt is also possible to automatically include the coupon code in the signup URL.\nThe format is the following:\ndomain/checkout/membership_plan_url/?refcode=\nname of the coupon\n.\nExample: https://bd-documentation.directoryup.com/checkout/2/?refcode=SPRING25 (1). The code is applied in the promo code box as soon as the page opens (2).\nUsage Tracking\nThe\nUsage\ncolumn shows two numbers for each coupon:\nUsed\nis the number of times the code has been used to place an order. This is the count that checkout checks against\nMaximum Uses\n, so an order counts as soon as it is placed, including a free-trial signup that has not been paid yet.\nMax Uses\nis the limit set in\nMaximum Uses\n, or\nUnlimited\nwhen it is 0.\nWhen Used reaches Max Uses, a\nLimit Reached\nlabel appears under the numbers, and checkout no longer accepts the code. In this example,\nLAUNCH50\nallows one use and was used once for a free-trial signup, so it shows\nUsed: 1 Time\nand\nLimit Reached\n.\nClick\nUsed\nto open\nFinance » Search Subscriptions\nin a new tab, filtered by that coupon code (1). It lists every subscription the code was used on, and each one shows the code next to its price (2).\nRevenue\nThe\nRevenue\ncolumn shows\nApplied Invoices\n, the number of paid invoices that include the code, and below it the total amount of those paid invoices.\nApplied Invoices is counted separately from Used, so the two numbers can differ. An order that has not been paid yet, such as a free trial, counts as a use but not as an applied invoice. A recurring discount adds an applied invoice each time a renewal is paid, without adding a use. In this example,\nLAUNCH50\nshows\nApplied Invoices: 0\nbecause its free trial has not been paid, while\nSPRING25\nhas one paid invoice of 149.99.\nClick\nApplied Invoices\nto open\nFinance » Transaction History\nin a new tab, filtered by that coupon code (1) and showing the\nPayments Received\ntab (2). Each invoice there shows the code under its product (3).\nIMPORTANT NOTES:\nWe recommend displaying only the monthly or yearly membership levels while using coupon codes because if the member uses the coupon code for 100% off the first time in a yearly membership, they will get a free year.\nIf\nOnly visible when manually creating subscription within admin area?\nis ticked for every price of a membership plan (2), so no payment option is available at signup, the system uses the plan's\nPreferred Payment Term\n(1):\nWhen a member applies a coupon code, a message appears below the promo code box saying whether the discount applies to every payment or only to the first one.\nNOTE:\nThe Order Summary needs to be enabled in the Membership Plan settings for the Promo Code field to display in the checkout page for that plan.\nThese messages are Text Labels and the admin can edit them under Settings » Text Labels:\nNOTE:\nThe text label will be displayed depending on the type of discount (Selected in step 2 above).\nUse\nNon-Recurring Help\nText Label and\nRecurring Help\nText Label for:\n» Percentage Discounts\nand\nFixed Value\npromo codes.\nUse\nPromo Code Override Recurring\nLabel and\nPromo Code Override Non-Recurring\nLabel for:\n» Price Override\npromo codes.\nUse\nPromocode One Time Help Text Label\nwhen the code is applied to a one-time payment (a plan billed One Time). The label fills in the discount amount automatically.\nIn\nFinance » Transaction History\n, each invoice paid with a coupon shows\nCoupon Code: <code>\nunder the product. The link opens that coupon in\nFinance » Coupon Codes\n:\nWho is this for?\nThe Easy Coupon Codes add-on is for website owners and businesses who are ready to drive sales and increase conversions.\nThis is the add-on is perfect if the answer is “\nYes\n” to at least one of the following questions:\nDo you want more members to join your website?\nDo you want to generate more revenue from paying members?\nDo you want to increase your brand’s online visibility?\nDo you want a strategic tool to help market your website?\nDo you want to track conversions from affiliate partners?",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737946/original/WaOLCane6OPX393YFZrzJtC3NCXa5gsQTA.png?1791937686",
+            "description": "Finance » Coupon Codes highlighted in the admin menu, with the Coupon Codes list open beside it."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737951/original/7e12uNzgra54HTGo0shwjFnWQML4mJS8fw.png?1791937688",
+            "description": "The status filter above the Coupon Codes list, set to Show All."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737952/original/xsjJo0jIG6rgD6aUAVB_iUEVmBQLj60Z9Q.png?1791937689",
+            "description": "The New Coupon Code button at the top right of the Coupon Codes page."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737955/original/ep3iNu9DJmeGi5fny7MVmRHuSKISdVZ9fQ.png?1791937690",
+            "description": "The Add Coupon Code form open in a window, from Enter Coupon Code down to the Sign Ups & Upgrades tab."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737956/original/ra5KXCCAB_Dzl5O3B2u9PX7kb6cwb6hLHQ.png?1791937692",
+            "description": "The Enter Coupon Code field filled in with FACEBOOK20."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737957/original/HZCP9eJdIf_MXnnTfd3e6_pPGaiPzrgRbw.png?1791937693",
+            "description": "The Type of Discount menu open, listing Percentage Discount, Fixed Value (i.e. $10 off) and Price Override."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737958/original/Kd37xy6iDHeOpn7S7Un9tkWeBsFqaVo8xQ.png?1791937694",
+            "description": "The Enter Value of Discount field filled in with 20."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737959/original/HpmIz3klThkqH3Gn5Gl2tjsFcAUPj7jJow.png?1791937695",
+            "description": "The Maximum Uses field set to 5, with the note to enter 0 for unlimited uses."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737962/original/-yJPz2A7NC4RPy2WbqDa3XvjRF4GaNhZAA.png?1791937696",
+            "description": "The Coupon Code Start Date field, empty so the code can be used right away."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737963/original/yJ0pMbORmFcYB39nf39iwZIQhTSb-e7jDA.png?1791937697",
+            "description": "The Coupon Code Expiration Date field, empty so the code does not expire."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737964/original/S-0xl3gh26fnHMG2su46dO8diM3y5ejBGw.png?1791937698",
+            "description": "The What Can This Code Be Used For? section with Sign Ups & Upgrades, Lead Purchases, Digital Products and Pay-Per-Post checkboxes."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737965/original/TFqucTsk0tg0JjCM5bTIM1OiQ68ySm5LxQ.png?1791937700",
+            "description": "The Sign Ups & Upgrades tab with its usage, recurring, credit card, billing cycle and membership plan settings."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737966/original/zjWalcXubnriJKEXLokEVoFQJ76LeE7n_w.png?1791937701",
+            "description": "The Lead Purchases tab selected, showing its credit card setting and the plans that can use the code for leads."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737967/original/E90HLdvPQsBeeSxi3wxrXLoXwNaA08DV8Q.png?1791937702",
+            "description": "The Digital Products tab selected, showing its credit card setting and keyword search."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737968/original/DXyfvMaYob5pNsQYrME8Q9Z9hCNbi4isQw.png?1791937703",
+            "description": "The Pay-Per-Post tab selected, showing plan checkboxes for each post type such as Article and Audio File."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737969/original/dNdP30VTXhIwbigCa6PJK1aHzGbxcfYWmg.png?1791937705",
+            "description": "A member's Review Order window with SPRING25 entered under Have a Promo Code?, marked valid, and a 0.25 Promo Discount bringing the total to 0.75."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737970/original/fgqKqe7rp-yu0M1wY4ogg8C85LLmPxf5Bw.png?1791937706",
+            "description": "The When Can This Code Be Used? menu open, listing Sign Ups & Upgrades, New Sign Ups Only and Upgrades Only."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737971/original/bX3U6vueyihp8zM1CAxnk_SRybwbuqPM1g.png?1791937707",
+            "description": "The Apply to Recurring Payments? menu open, listing Yes and No."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737972/original/n4X2tB_ZJ4FTJcG4Hfgabdjc8dCnvHdxew.png?1791937708",
+            "description": "The Require Credit Card When $0.00? menu open, listing YES - Require Card and NO - Hide Credit Card Fields."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737973/original/7HeH_e-K3xGn9iJghWi2HubQChPdtrRDlg.png?1791937709",
+            "description": "Checkout with a 100% code applied: the order total is 0.00 and the Enter Billing Information card fields still show."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737974/original/hE5gBrlKcxewxNCH73Ney3KT_dksZ9V_5Q.png?1791937711",
+            "description": "Checkout with a 100% code applied: the order total is 0.00 and no credit card fields are shown."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737975/original/v3B9ls405e5O-3aanEzfD4qvitAw35FI6A.png?1791937712",
+            "description": "The billing cycle checkboxes: Monthly, Quarterly, Semi-Annually, Annually, Biennially, Triennially and One Time."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737976/original/DceBhSE-8d4DsWf2v-aOVcoInz7vvkc98Q.png?1791937713",
+            "description": "The membership plan checkboxes with Select All, Featured and Premium."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737977/original/UX2zrPBcayw9fMy1jLtHYRi_fYJsozMScA.png?1791937714",
+            "description": "The Internal Admin Notes field filled in with a note about a Facebook campaign code."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737978/original/Eni-s6qXFcp8ebXYR4MXcxa1pRdVey00Qg.png?1791937715",
+            "description": "A signup page opened with ?refcode=SPRING25 in the address (1), with SPRING25 already applied in the promo code box (2)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737979/original/653oMPXx9gaMZbmXd3fUzdojnzLoFqbxwA.png?1791937716",
+            "description": "The Usage column for two coupons: LAUNCH50 shows Used: 1 Time, Max Uses: 1 and Limit Reached; SPRING25 shows Used: 1 Time and Max Uses: 10."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737980/original/hQ7zoZI9WQqOxwq2mEuKUg0GBphcQ9GOKw.png?1791937717",
+            "description": "Search Subscriptions opened from the Used link, filtered to LAUNCH50 (1), listing the subscription tagged with the LAUNCH50 code (2)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737981/original/hsN7qxdcbslDg-umgS-5B-tgOPDLZYhdrw.png?1791937719",
+            "description": "The Revenue column for two coupons: LAUNCH50 shows Applied Invoices: 0 and 0.00; SPRING25 shows Applied Invoices: 1 and 149.99."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737982/original/BM4nBidNvBylmzZpplnQmCceU_lbp-Flcg.png?1791937720",
+            "description": "Transaction History opened from the Applied Invoices link, filtered to SPRING25 (1) on Payments Received (2), with the invoice showing Coupon Code: SPRING25 (3)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737983/original/fNelOML4EkJNq_KM93Mpv4PBcFlGF2P0HA.png?1791937722",
+            "description": "A membership plan's Preferred Payment Term (1) and the Only visible when manually creating subscription within admin area? checkbox under a price (2)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737984/original/BqCVkVoIG61KdEqI8BPUR6jGsXSBDhqFGg.png?1791937723",
+            "description": "The message below the promo code box at checkout: 25% discount applied to your first payment, with regular pricing from the next payment cycle."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737985/original/XzI2ohxmMUxYlCKYcNxFGWKTrNQV59wyCA.png?1791937724",
+            "description": "Settings » Text Labels searched for promocode, listing the five coupon help text labels with their variables and default text."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186737986/original/49nVFqBMQlkFXDE4vWALO8s5dfIQW1-HAA.png?1791937726",
+            "description": "A paid invoice in Transaction History with the Coupon Code: SPRING25 link under its product."
+        }
+    ]
+}

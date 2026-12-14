@@ -1,0 +1,31 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret environment files
+.env
+.env.*
+
+# Local databases and vector stores
+*.db
+chroma_db/
+
+# Logs
+*.log
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+
+# Generated Inbox Agent data
+inbox-agent/approval_tracking.json
+inbox-agent/email_drafts.json
+inbox-agent/human_feedback.jsonl
+
+# Generated Knowledge Brain escalation data
+knowledge-brain/data/escalations.jsonl

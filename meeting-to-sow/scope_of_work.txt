@@ -1,0 +1,135 @@
+SCOPE OF WORK
+==================================================
+
+PROJECT OVERVIEW
+Business Directory Website Development
+
+CUSTOMER REQUIREMENTS
+
+1. Business directory website
+Status: Needs human review
+Knowledge Brain Answer: [NEEDS_HUMAN] I don't have enough information in the documentation to answer this question.
+Sources:
+- What The Brilliant Directories Support Team Can Help With
+  https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with
+- Europe's General Data Protection Regulation (GDPR) Compliance
+  https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+- Where To Get Help & Support
+  https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support
+
+2. User registration and business profiles
+Status: Needs human review
+Knowledge Brain Answer: [NEEDS_HUMAN] I don't have enough information in the documentation to answer this question.
+Sources:
+- Europe's General Data Protection Regulation (GDPR) Compliance
+  https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+- Understanding Member Category Relationships in MySQL
+  https://support.brilliantdirectories.com/support/solutions/articles/12000035993-understanding-member-category-relationships-in-mysql
+
+3. Business profile details and images
+Status: Potential documentation match - verify with human
+Knowledge Brain Answer: Yes, the Developer Hub article explains how to support a customer's requirement for business profile details and images. The documentation provides guidance on:
+
+1. **Profile Photos**: Ensure that profile photos are uploaded in the correct aspect ratio to maintain the best visual appearance across various display areas.
+2. **Profile Cover**: The profile cover settings will automatically adjust the ratio to ensure members do not upload images that are forced into a specific shape.
+3. **Image Optimization**: The default settings are designed to fit images well on the website while optimizing for load speed and meeting minimum social media sharing requirements.
+
+The article emphasizes that unless there are significant customizations to the website's design, the default settings are already optimized, making it unnecessary to change the image settings manually.
+
+Source: Developer Hub » Image Settings » Profile Photos, Logos & Cover
+https://support.brilliantdirectories.com/support/solutions/articles/12000019275-developer-hub-image-settings-profile-photos-logos-cover
+Sources:
+- Developer Hub » Image Settings » Profile Photos, Logos & Cover
+  https://support.brilliantdirectories.com/support/solutions/articles/12000019275-developer-hub-image-settings-profile-photos-logos-cover
+- Europe's General Data Protection Regulation (GDPR) Compliance
+  https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+- Developer Hub » Image Settings
+  https://support.brilliantdirectories.com/support/solutions/articles/12000019278-developer-hub-image-settings
+
+4. Search businesses by location and category
+Status: Needs human review
+Knowledge Brain Answer: [NEEDS_HUMAN] I don't have enough information in the documentation to answer this question.
+Sources:
+- Setting Up Locations For UK Directories
+  https://support.brilliantdirectories.com/support/solutions/articles/12000021026-setting-up-locations-for-uk-directories
+- How To Edit The Default Search Results Radius For The Site
+  https://support.brilliantdirectories.com/support/solutions/articles/5000682672-how-to-edit-the-default-search-results-radius-for-the-site
+- Google Maps API: Features, Functions, and Key Considerations
+  https://support.brilliantdirectories.com/support/solutions/articles/5000682639-google-maps-api-features-functions-and-key-considerations
+
+5. Monthly membership subscriptions
+Status: Potential documentation match - verify with human
+Knowledge Brain Answer: Yes, the Brilliant Directories documentation explains how to support a monthly membership subscriptions requirement. Follow these steps:
+
+1. Go to Finance » Membership Plans and click Edit.
+2. Then go to the "Sign Ups & Upgrades" tab.
+3. Scroll down and add the price of the recurring monthly subscription option.
+4. Make sure the "Account type" says "Paid".
+
+Source: How To Manually Bill A Member / Create A Subscription For A Member
+https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member
+Sources:
+- How To Manually Bill A Member / Create A Subscription For A Member
+  https://support.brilliantdirectories.com/support/solutions/articles/12000008873-how-to-manually-bill-a-member-create-a-subscription-for-a-member
+- Setting up Recurring Payments
+  https://support.brilliantdirectories.com/support/solutions/articles/12000046485-setting-up-recurring-payments
+- Setting up One Time Payments
+  https://support.brilliantdirectories.com/support/solutions/articles/12000043478-setting-up-one-time-payments
+
+6. Business owners can manage their profiles
+Status: Potential documentation match - verify with human
+Knowledge Brain Answer: To ensure that business owners can manage their profiles, the Brilliant Directories documentation provides several key points:
+
+1. Members must provide their consent to obtain, process, and store their personal data.
+2. Consent must be clear, concise, specific, and separate from other terms and conditions.
+3. Consent cannot be given through pre-checked boxes; instead, it should be collected through an un-checked box or other method.
+
+These requirements help in implementing the "Consent" lawful basis for processing, which is one of the legal bases mentioned in the GDPR to ensure compliance. By following these guidelines, directory website owners can meet the GDPR requirements and enable their business owners to manage their profiles effectively.
+
+Source: Europe's General Data Protection Regulation (GDPR) Compliance
+https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+Sources:
+- Europe's General Data Protection Regulation (GDPR) Compliance
+  https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+- What The Brilliant Directories Support Team Can Help With
+  https://support.brilliantdirectories.com/support/solutions/articles/5000649876-what-the-brilliant-directories-support-team-can-help-with
+
+7. Admin dashboard for users, businesses, and subscriptions
+Status: Needs human review
+Knowledge Brain Answer: [NEEDS_HUMAN] I don't have enough information in the documentation to answer this question.
+Sources:
+- Account Details Section For Members
+  https://support.brilliantdirectories.com/support/solutions/articles/12000046936-account-details-section-for-members
+- Where To Get Help & Support
+  https://support.brilliantdirectories.com/support/solutions/articles/5000649874-where-to-get-help-support
+- Europe's General Data Protection Regulation (GDPR) Compliance
+  https://support.brilliantdirectories.com/support/solutions/articles/12000042446-europe-s-general-data-protection-regulation-gdpr-compliance
+
+==================================================
+END OF SCOPE OF WORK
+
+DEVELOPMENT TASK ESTIMATES
+
+1. Business directory website setup
+Estimated Time: 2 days
+
+2. User registration and business profile development
+Estimated Time: 4 days
+
+3. Business profile fields and image upload
+Estimated Time: 3 days
+
+4. Location and category search
+Estimated Time: 4 days
+
+5. Monthly membership subscription setup
+Estimated Time: 3 days
+
+6. Business owner profile management
+Estimated Time: 3 days
+
+7. Admin dashboard development
+Estimated Time: 5 days
+
+Total Estimated Development Time: 24 days
+Note: These are preliminary estimates and require human review.

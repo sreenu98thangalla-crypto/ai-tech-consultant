@@ -1,0 +1,23 @@
+{
+    "title": "Member Leads » Lead Settings » Notifications",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000008056-member-leads-lead-settings-notifications",
+    "content": "Member Leads » Lead Settings » Notifications\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000008056\nThe\nNotifications\nsettings control the emails sent to the site admin and to the visitor when a lead is submitted.\nOpen the Notifications Settings\nNavigate to\nInteractions » Member Leads\n(1).\nClick\nLead Settings\n(2) at the top of the page.\nIn the Lead Settings drawer, click\nNotifications\nunder\nLead Rules\nin the side menu.\nThe Notifications settings have two tabs:\nAdmin\n: Controls notifications sent to the website administrators.\nVisitor\n: Controls notifications sent to the visitor who submits the lead form.\nWith the\nAutomatic Lead Matching\nadd-on, open the\nLead Rules\ntab of the drawer, click\nEdit\nbeside a rule and then click\nNotifications\n. Each rule has more notification options there (see\nAuto-Match Workflows » Additional Notifications Settings\n).\nAdmin\nEmail Admin When Lead Submitted\n: Turn this on to email the admin address(es) whenever a lead is submitted on the website.\nEmail template\n: Appears when the setting above is on. Choose the email template sent to the admin for each new lead (the default is\nadmin-lead-submitted\n).\nVisitor\nEmail Visitor After Lead Submission\n: Turn this on to email the visitor automatically after they submit a lead.\nEmail template\n: Appears when the setting above is on. Choose the email template sent to the visitor (the default is\nvisitor-lead-submitted\n).\nSend a copy of this email to the Admin email address(es)\n: Also sends the visitor's email to the admin email address.\nVisitor Email Variable\n: The lead form field that holds the visitor's email address. The visitor email is sent to the address entered in this field. The default is\nlead_email\n, and it is locked to prevent accidental changes. Leave it unchanged for most websites; click\nEdit\nonly when a custom lead form stores the visitor's email in a different field.\nClick\nSave\nat the top of the drawer to keep the changes.\nNotifications for Additional Lead Rules\nWith the\nAutomatic Lead Matching Add-On\n, the admin can\ncreate additional lead rules\non the\nLead Rules\ntab of the Lead Settings drawer.\nWhen a lead is submitted through a form that is not tied to a specific member (for example, the /getmatched page), the lead-submitted notifications follow the\nMain Rule\n, the default rule.\nThe lead-submitted notifications of an additional rule apply only to direct leads sent to members on the membership plans that rule applies to. Choose those plans in the rule's\nRule Settings\nsection, under\nApply Rule to Membership Plans\n(1).",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187309664/original/asPDGWC4C4M5v7aGob49S6nGgy5bdXZ4pQ.png?1792786884",
+            "description": "The Member Leads page with Member Leads in the Interactions menu numbered 1 and the Lead Settings button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187309666/original/ud1u2tXJym_cUHDEel6zKZxFh4imCvZ6nw.png?1792786886",
+            "description": "The Notifications section on its Admin tab with Email Admin When Lead Submitted numbered 1 and its email template numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187309669/original/Yw8BkY5kn2ex67-AaCL6cGIxWOToevvvog.png?1792786887",
+            "description": "The Notifications section on its Visitor tab with Email Visitor After Lead Submission, its email template, the admin copy checkbox and the locked Visitor Email Variable numbered 1 to 4."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187309670/original/NlkDNnCUbOf_PKIhalsl6I727ULC22t-Nw.png?1792786888",
+            "description": "An additional lead rule's Rule Settings section with Enable This Rule, Rule Name and Apply Rule to Membership Plans, the last numbered 1."
+        }
+    ]
+}

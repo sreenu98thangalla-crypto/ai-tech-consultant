@@ -1,0 +1,19 @@
+{
+    "title": "How To Edit The SEO For Social Media Sharing for SEO Templates",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000682655-how-to-edit-the-seo-for-social-media-sharing-for-seo-templates",
+    "content": "How To Edit The SEO For Social Media Sharing for SEO Templates\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000682655\nSteps\nNavigate to\nMy Content\n>\nSEO Templates\n.\nLocate the relevant template and click\nCustomize\nor\nEdit\n.\nOn the\nSEO Settings\ntab, scroll down to the\nSocial Media Sharing\nsection.\nUpdate the fields as needed.\nClick\nSave Changes\n.\nSocial Media Shared Image\nA\nSocial Media Shared Image\ncan be set for the template. As with other SEO settings, this is treated as a suggestion: social media platforms and search engines decide at their own discretion whether to use the supplied image.\nThe template's\nSocial Media Shared Image\nis a fallback. When a page has an image of its own, that image is shared instead:\nMember profile pages:\nthe member's own\nListing Social Meta Image\nis used first, then the member's cover photo, logo or profile photo.\nPost pages:\nthe post's image, or the video thumbnail for a video post.\nPhoto album pages:\nthe album's first photo.\nThe template image is used only when the page has none of these, for example a post saved without an image or a photo album with no photos. When the template has no\nSocial Media Shared Image\neither, the site's\nDefault Social Media Image\nis used.\nLinks shared before an image change.\nFacebook and LinkedIn store the image of each link the first time it is shared. To show a new image on a link that was already shared, refresh it in the Facebook Sharing Debugger or the LinkedIn Post Inspector.\nThe default social media image and the full order of precedence are covered in the \"\nHow to Set a Default Social Media Image\n\" article.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186739989/original/3hV8TEMxv8CHmaq-Fuf6WRqgSKKxtJPvuw.png?1791943253",
+            "description": "The SEO Templates page in the admin, with My Content > SEO Templates highlighted in the left menu."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186739990/original/ioD9IPvDPXHkG_L80OPSbM5V2c9zslgFuw.png?1791943255",
+            "description": "The SEO Templates list with the Edit button highlighted on the Member Profile - Main Listing template."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186739991/original/8kNVmUYtxLCi5wF-WBosPjuIPi6VCGu_ow.png?1791943256",
+            "description": "An SEO template open for editing, with the SEO Settings tab and the Social Media Sharing section, including the Social Media Shared Image field, highlighted."
+        }
+    ]
+}

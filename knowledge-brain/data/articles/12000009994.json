@@ -1,0 +1,43 @@
+{
+    "title": "How to Add a Website Blog Article",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000009994-how-to-add-a-website-blog-article",
+    "content": "How to Add a Website Blog Article\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000009994\nBy default, all Brilliant Directories sites come with a specific membership plan named\n\"Admin - Blog Author\"\n. This plan is not searchable and is meant for the admin of the site to add specific content like\nDigital Products\nand Blog Articles.\nThe Difference Between Blog Article and Community/Member Article\nTo enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.\nCreate Blog Post\nLogin as any user or member that has access to the Blog Article post types. In the admin, go to\nMy Members » Search Members\n, find the member, open the row's\nActions\nmenu and click\nLogin as Member\n.\nOn the left sidebar find\nthe Blog Article\npost type, click on it to make a new post.\nIMPORTANT\nIf the Website Blog Article is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nCreate Blog Form\nAdd some content to the article such as the title, description, image and more as explained below.\nPublish content on the site or save it as a draft.\nAdd the Title of the article.\nFeatured Blog Article Slider\nAdd On needed.\nUpload an image to the article with\nUpload Image\nor\nStock Photos\n. A photo already used on one of the member's other posts can be reused with the\nChoose From My Images\nbutton, which uses the same image file instead of uploading a second copy. It lists only photos from the member's own posts (the newest 60), not files in the Media Manager, and it shows only when the member has a photo on another post.\nEnter the category that matches the content.\nAdd a date to publish the Website Blog Article.\nEnter keywords that apply. Separate with comma.\nAdd content to the article. The text editor can insert images by uploading them, by URL, or from the Stock Photo Library, and offers different font types and link styles. To reuse an image already in the Media Manager, click\nCopy Link\non it there and add it with\nInsert Image » By URL\n.\nEnter Meta Title\nEnter Meta Description\nEnter Meta Keywords\nAdding Images to Blog Articles\nImages uploaded through the text editor are saved in the Media Manager, inside the member_uploads folder. The article's cover image is stored with the post itself and does not appear in the Media Manager.\nMy Content » Media Manager\nBecause the Media Manager is the central storage tool for site images, this post type is meant for admin use only. Allowing all users to upload here could lead to unnecessary or low-quality files, so keeping it limited to admins ensures the Media Manager stays clean and reliable.\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\nWebsite Blog Articles: Will show all the blogs and display the amount of Blogs in the account.\nAdd a New Website Article: Click to add a new blog. It will not display if the limit of posts has been reached.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\nOrder of the Posts on the Page: Newest, Oldest, Updated (First), Updated (Last), Start Date (First), Start Date (Last).\nFilter by Status: Published, Draft or Expired.\nFilter by Keyword: Enter a desired keyword to display all blog articles that contain it.\nOnce the Blog Article has been created, it will display the current Status (Published, Draft, Expired).\nThe number of views and Bookmarks will only show if the correspondent Add Ons are active on the site.\nClick on the\nActions\nbutton to View, Edit, Clone or Delete the post:\nBlog Post Page\nLastly, all  Post Types have a designated search results page:\nEG:\nhttp://yourbrilliantdomain.directoryup.com/blog\nBlog Tips\nWe recommend watching this excellent video that covers How to Start Blogging on Your Website:",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963875/original/T1qDUAhFaCxAOytS4ZimRTrpbSDdTaYJGQ.png?1795630353",
+            "description": "The Membership Plans list with the Admin - Blog Author plan outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963863/original/vVFA6yErBZhVZNs1aBgsNkMdzXBADM9wEg.png?1795630348",
+            "description": "Search Members showing a member on the Admin - Blog Author plan, with the plan numbered 1 and the row's Actions button numbered 2; the member's name is blurred."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963870/original/GrOyyvGYy8MDXs5FNbGpRvhK2N_BrLnYgg.png?1795630350",
+            "description": "A member's Website Blog Articles page with Website Blog Articles in the dashboard sidebar numbered 1 and the New Website Blog Article button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963873/original/BKlTp2slDfj9OgrhtTJlVj91nCl7YImEqA.png?1795630352",
+            "description": "The blog article form's photo box with the Choose From My Images button outlined below Upload Image and Stock Photos."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963858/original/kG8pVgnFrkq5liZWmQCIbE4h5td9YPWSBw.png?1795630342",
+            "description": "The new blog article form with each field numbered to match the steps, including the photo box with Choose From My Images."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963861/original/L5lKQowC0RiH8EtIaDNOFnvJOc_340_Q-w.png?1795630345",
+            "description": "The member's Website Blog Articles list with the tab, New Website Blog Article, entries per page, sort order, status filter and keyword filter numbered 1 to 6."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963862/original/vvQZqqhS5IrGRmsslb-xi48WSuFd3trijg.png?1795630346",
+            "description": "A blog article in the member's Website Blog Articles list with its status and view count outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963857/original/xZ_dbamMwf7WUBN3VgvEEJXNLPMC0XOpnA.png?1795630341",
+            "description": "The Actions menu of a blog article open, showing View Post, Edit Post, Clone Post and Delete."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963877/original/0-sR65fKxHJOuwuswnwI48yJeC8xmd_r-A.png?1795630355",
+            "description": "The public Website Blog Articles search results page with the /blog address outlined."
+        }
+    ]
+}

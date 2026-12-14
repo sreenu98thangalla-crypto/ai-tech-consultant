@@ -1,0 +1,55 @@
+{
+    "title": "How to Post an Event",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002335-how-to-post-an-event",
+    "content": "How to Post an Event\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002335\nTo post an Event, access the Member Dashboard. On the left sidebar, locate the Events post type and click on it, then click\nNew Event\nto add a new post.\nImportant\nIf the Events option is not included in the Member Dashboard, the post needs to be enabled for the membership plan in the Post Publishing tab:\nFinance » Membership Plans - Post Publishing\nCalendar Features Overview\nThis article includes two different calendar-related features available for Events:\nAdd to Calendar button:\nAutomatically appears on the Event Detail Page and allows visitors to save the event to Google Calendar, Apple Calendar, and Outlook Calendar.\nAdd to Calendar Widget:\nA manually installed sidebar widget that can be added from Sidebar Manager to display the event calendar button in the sidebar area of the Event Detail Page.\nIf searching for instructions related to the sidebar calendar widget, calendar sidebar button, or event calendar button widget, see the section:\nAdding the \"Add to Calendar Widget\" to Sidebar\n.\nAdd content to the post, for example: title, description, image, and other relevant details as explained below:\nPublish the content on the site or save it as a draft.\nAdd the Event title.\nAdd an image to the Event.\nUpload Image\nuploads a photo from the computer, and\nStock Photos\nadds one from the\nStock Photo Library for Post\n.\nChoose From My Images\nreuses a photo already used on one of the member's other posts, as explained in\nReusing a Photo From Another Post\nbelow.\nSelect the applicable Event category. This field shows when categories have been set up for the Event post type.\nChoose whether the Event repeats (\nDoes this repeat?\n). The\nAuto-Recurring Events\nAdd-On is required.\nSelect \"Start Time\" from the time dropdown.\nSelect \"End Time\" from the time dropdown.\nSelect \"Start Date\" from the calendar.\nSelect \"End Date\" from the calendar.\nAdd the cost to attend the Event.\nAdd an external link if necessary.\nAdd the Event address.\nAdd the Venue name.\nThe complete address will auto-populate after entering the address in step 12.\nEnter applicable keywords separated by commas.\nEnter the Event description.\nReusing a Photo From Another Post\nThe\nChoose From My Images\nbutton in the photo box lets a member reuse a photo already used on one of their other posts, so the same picture does not have to be uploaded again. The post then uses the same image file as the other post, instead of storing a second copy.\nThe button shows only when the member has a photo on at least one other post. The photo of the post being edited is not listed.\nThe list holds only photos from the member's own posts (the newest 60). Photos from other members' posts and files in the Media Manager are not listed.\nClick a photo in the list to use it. Choosing a file with\nUpload Image\nafterwards replaces the pick.\nDeleting a post from the Member Dashboard keeps a photo that another post still uses. The photo file is removed only with the last post that uses it.\nThe same button is available on the other post types that use a single photo, such as Articles, Blogs, Jobs, Coupons and Discussions.\nEvent Post Status & Actions\nOnce the Event Post has been created, the current status will display (Published, Draft, Expired). The number of views and bookmarks will only appear if the corresponding add-ons are active on the site. Click\nhere\nto learn more.\nClick on the\nActions\nbutton to view, edit, clone, or delete the post:\nMember Dashboard Options\nDifferent options are available in this section:\nEvents:\nDisplays all events and the total number of events in the account.\nAdd a New Event:\nAdds a new event. This option will not display if the post limit has been reached.\nEntries per page:\nSelect how many entries display per page (5, 10, 25, or 50).\nOrder of Posts:\nNewest, Oldest, Updated (First), Updated (Last), Start Date (First), Start Date (Last).\nFilter by Status:\nPublished, Expired, or Draft.\nFilter by Keyword:\nEnter a keyword to display event posts containing it.\nAll Post Types have a designated search results page:\nExample:\nhttps://www.demobootstrap.com/events\nEvent Detail Page\nThe Event Detail Page displays all information added to the Event Post. At the top of the page, an\nAdd to Calendar\nbutton allows attendees to save the event to a personal calendar. Supported calendar platforms include\nGoogle Calendar\n,\nApple Calendar\n, and\nOutlook Calendar\n. Note: This button can also be displayed in the sidebar using the\nAdd to Calendar Widget\n(see instructions below).\nAdding the \"Add to Calendar Widget\" to Sidebar\nFor sites that need to display the calendar button in the sidebar, add the\nAdd to Calendar Widget\n(also known as the\ncalendar widget\n,\nevent calendar button\n, or\nsidebar Add to Calendar button\n). This widget is manually installed using the Sidebar Manager and displays the same calendar functionality within the sidebar area of the Event Detail Page.\nGo to\nToolbox » Sidebar Manager\nand click\nCustomize\non \"Post Single Page\" under the default sidebars. If the site already has its own copy of that sidebar, click\nEdit\non it instead.\nIn\nAdd Widgets to Sidebar\n, search for \"Add to Calendar\" and select\nDisplay - Add to Calendar\n(the\nBootstrap Theme - Display - Add to Calendar\nwidget). It is added at the end of the list.\nDrag the widget to the desired position in the sidebar.\nClick\nSave\nin the\nUnsaved changes\nbar. Saving a default sidebar creates a custom copy of it for the site.\nThe widget then appears in the sidebar of the Event Detail Page.\nEvents Expiration\nTo display expired events on the search results page, go to\nMy Content » Edit Post Settings\nand click\nEdit\non the Event post type.\nOpen the Search Results Design tab and click on \"Additional Settings.\"\nScroll to\nDisplay Expired Posts in Search Results\n, select \"Yes,\" and click\nSave Changes\n.\nNote:\nEvents without a specified expiration date are treated as expiring on the same day as the start date if this setting is set to \"No.\"\nIf set to \"Yes,\" expired posts will appear in search results and in the Events Calendar.\nRecurring Events Add-On\nThe Auto-Recurring Events add-on enhances event functionality by allowing events to display in search results even after their initial start date has passed.\nMore information:\nHow To Enable The Recurring Events\nNote:\nTo enable this post type on a membership plan, go to\nFinance » Membership Plans - Post Publishing\n.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961151/original/qzMndrEg7_GoNFfsc9h60mYFI9DAR8IOZw.png?1795628003",
+            "description": "The member's Events page with Events in the dashboard sidebar numbered 1 and the New Event button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961140/original/dDKCsbnebhDwXyJdM--JdUrMEK5O_QJQlA.png?1795627993",
+            "description": "The New Event form with its fields numbered 1 to 16, from Publish and Title to the photo box and the description editor."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961152/original/oOHn0dIB5mK4iblLnDDNQZgUMzoAxlPQyg.png?1795628005",
+            "description": "The post photo box with the Choose From My Images button outlined below Upload Image and Stock Photos."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961154/original/dCYCBCX8W7I6J0EBckSEjPtYnEU7y8pl7A.png?1795628007",
+            "description": "The Choose From My Images window listing photos from the member's other posts."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961148/original/i5ZrmEgKhVTfUlfVb4hFrMNS1Ri6atsqEQ.png?1795628001",
+            "description": "An event in the member's Events list with its Published status and view count outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961139/original/Gy6LlckC_hK3E_mo4tajVf88dyNG0gOeFQ.png?1795627991",
+            "description": "The Actions menu of an event open, showing View Post, Edit Post, Clone Post and Delete."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961141/original/GDHG8y3B72L6bXNwApuArbKuFPE4_hcTwg.png?1795627995",
+            "description": "The member's Events list with the Events tab, New Event, entries per page, sort order, status filter and keyword filter numbered 1 to 6."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961157/original/iY1jDY6Fh079YvEdlrauwqRLl-_Vg-PwQg.png?1795628011",
+            "description": "The public Upcoming Events search results page with the /events address outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961142/original/u2_SInjMcmyb_S2wY8wjRe9JU-HgP9dzfQ.png?1795627997",
+            "description": "An Event Detail Page with the Add to Calendar menu open, listing Google Calendar, Apple Calendar and Outlook Calendar."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961155/original/AaeUWpqvZq6D_j2PfY79ud8lPETVU00u-g.png?1795628008",
+            "description": "My Content, Edit Post Settings, with the menu item numbered 1 and the Event post type's Edit button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961158/original/gaafvTL6wDtn1hzK9qvoYeRd2yFNq71IuA.png?1795628013",
+            "description": "The Edit Post Type page for Event with the Search Results Design tab numbered 1 and Additional Settings numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188961144/original/R_dKvoUrWKrgxDWlLwS9Wje67rCghiv4vw.png?1795628000",
+            "description": "The Display Expired Posts in Search Results setting, set to No, with its help text."
+        }
+    ]
+}

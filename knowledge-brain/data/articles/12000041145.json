@@ -1,0 +1,39 @@
+{
+    "title": "Modifying Invoices",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000041145-modifying-invoices",
+    "content": "Modifying Invoices\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000041145\nWe will start this article by explaining how to download invoices (Add-on). If information about editing invoice details is needed, scroll down to the\n'Modifying Invoice Information'\nsection\n.\nDownloading\nInvoices:\nBy default, the system does not send invoices automatically after a member pays; however, if the \"Downloadable PDF Invoices\" add-on is active, members can log in to their account and download the invoices from the Billing Section of their dashboard.\nNote:\nAnother add-on is available to send invoices automatically\nBilling Reminder Emails\nAdd-On.\n\"Invoiced To \"Address:\nThe\nBilling Address\nbutton on the Billing Information page opens a form for adding a billing address. This address is reflected only on their invoices and does not modify the listing address.\nThe\nSubscriptions\ntab lists the member's subscriptions:\nMeaning of Statuses:\nActive orders:\nThis means that this order is still open and if it's recurring, it will auto-renew every 30, 90, 182, or 365 days. If the order (subscription) is \"Active\" but, it was a One-Time Payment, it won't auto-renew.\nCancelled orders\n:\nThis means the order has been cancelled.\nWhen a member is deleted, by default, the system will auto cancel all subscriptions related to the member.\nModifying Invoice Information:\nSeveral invoice elements can be modified or specified.\nInvoice \"Pay To\" Instructions\nUsually, the \"Pay To\" section is empty; if it needs to be added to the site, go to Settings » Advanced Settings » Sign Ups & Billing tab » Billing section »\nInvoice Pay To Instructions\nand add the company information.\nThe ABN number can be added here to be compliant with Australian tax law or any other VAT number required.\nExample:\nNote: It is not recommended to add more than 5 lines here:\nThe payment information will be updated automatically by the system, depending on the membership plan, price, or posts purchased.\nImportant\n: Once the information is added in the advanced setting, make sure to refresh the website cache to reflect the change on all invoices. See how:\nRefresh the Cache\n.\nInvoice Language:\nPDF invoices print in the site's\nWebsite Language\n, set under Settings » General Settings » Localization (see\nSettings » General Settings » Localization\n).\nThe invoice labels and the status stamp (Paid, Unpaid, Cancelled or Refunded) print in that language. The language is applied when an invoice is downloaded, so invoices created earlier also download in the new language after the Website Language is changed. Product descriptions print as entered.\nMost languages in the list print translated invoices. The exceptions, which print in English, are Bengali (Bangladesh), the three Chinese options, the three English options, Hindi, Japanese, Korean and Thai. The full list is in\nDownloadable PDF Invoices Add-On\n.\nInvoice PDF Logo\nBy default, the system will use the \"Website Logo\" but if it needs to be replaced due that it is too big or a new logo needs to be used, then upload a new \"Invoice PDF Logo\". The image must be in JPG format..\nTo upload an Invoice Logo go to:\nSettings >> General Settings >> Brand Images\nsection.\nFor more information about downloading invoices, see this article:\nHow To Download Invoices",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346190/original/qPvFmNuc4w4wvAXvwXwnq46YrairlbzxIg.png?1796341618",
+            "description": "The member dashboard with the Billing Information link in the Account Details box highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346161/original/JfRnE8_Kh_YopOOziBS5wIvPA2PdEr5TdA.png?1796341610",
+            "description": "The member Billing Information page with the Billing Address button highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346162/original/3NZuevoHqoGrsakpmyjbuqcIGkTh4A_0Jw.png?1796341612",
+            "description": "The Billing Address form opened from the button: Billing Name, Company Name, Street Address, Country, State, City and Postal Code."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346187/original/z-f8ffvdza_llQvxwFiaXO5JO2Xa2iEfHA.png?1796341616",
+            "description": "The Subscriptions tab on the member Billing Information page listing the primary membership subscription."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346186/original/MQ9cfIQYF47OH3J4FEMLbbgYJRmOj9i18A.png?1796341614",
+            "description": "Settings, Advanced Settings, Sign Ups and Billing tab, Billing section, with the Invoice Pay To Instructions setting highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346163/original/XZt83jVbV2TN4HPAeNfTqecu6adFbe80Aw.png?1796341613",
+            "description": "The top of a PDF invoice with the Pay To details printed at the top right and the PAID stamp."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346191/original/HCk7lPRmu9SzsM2SqmElmSI0AXiGO63QLg.png?1796341619",
+            "description": "Settings, General Settings, Localization tab with the Website Language setting highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12189346188/original/deiyxi5q-9m_RIs-p99xkL3ncSwGgDBxKA.png?1796341617",
+            "description": "Settings, General Settings, Brand Images tab with the Invoice PDF Logo tile highlighted."
+        }
+    ]
+}

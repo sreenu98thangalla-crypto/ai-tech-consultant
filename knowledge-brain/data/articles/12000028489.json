@@ -1,0 +1,27 @@
+{
+    "title": "How To Change The Name, Tab Title & URL Of A Post Type",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000028489-how-to-change-the-name-tab-title-url-of-a-post-type",
+    "content": "How To Change The Name, Tab Title & URL Of A Post Type\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000028489\nA post type's name, its tab title on member profiles, its search results page title and its URL can all be changed from the post type's settings. This article uses the\nClassified\npost type as an example.\nGo to\nMy Content » Edit Post Settings\n.\nFind the post type to rename (the search box at the top right of the list filters it) and click\nEdit\n.\nPost Type Name\nThe\nPost Type Name\nfield at the top of the page (1) holds the name used to refer to this type of post throughout the site. Give it a unique name.\nThe name is plain text: any HTML tags typed into it are removed when the post type is saved.\nURL Permalink\nIn the\nGeneral Settings\ntab, update the\nURL Permalink\n(1) to match the new name. Only use alphanumeric characters.\nProfile Page Tab Title\nIn the\nProfile Page Design\ntab (1), the\nProfile Page Tab Title\n(2) is the title of this post type's tab on member profiles.\nSearch Results Page Title\nIn the\nSearch Results Design\ntab (1), the\nSearch Results Page Title - H1\n(2) is the heading visitors and members see on this post type's search results page.\nClick\nSave Changes\nwhen finished.\nConfirm Changes\nWhen the URL Permalink was changed, saving the post type opens the\nDo you want to update the Post URL?\nmessage, EG \"The URL of this Post Type has been changed from classifieds to classifieds-for-sale. Do you also want to update the URL of all associated posts?\"\nYes, Continue\nalso moves every post of this type to the new URL, so a post at /classifieds/... now shows at /classifieds-for-sale/....\nNo, cancel\nkeeps the posts at their current URLs. The post type's own changes, including its new URL Permalink, are already saved.\nRefresh the website's cache to see the changes on the live site:\nRefreshing Live Site\nChanged Title and URL\nThe post type's search results page uses the URL Permalink (1) and the Search Results Page Title (2), so a new title and URL show on the front end as soon as they are saved and the cache is refreshed.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054388/original/aRXEH8PQQf_1aM2yw61x_har8c87B6TkOw.png?1792465343",
+            "description": "The Edit Post Type page with the Post Type Name field (1) set to Classified."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054389/original/Ayvx-slXH3WE1vtQO4--0OJh6BC8Nr4xtw.png?1792465345",
+            "description": "The General Settings tab with the URL Permalink field (1) set to classifieds."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054390/original/Oqcyk8GCR_ohXgqZkRLEbQtRFTCWK9Dwaw.png?1792465346",
+            "description": "The Profile Page Design tab (1) with the Profile Page Tab Title field (2)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054391/original/Cufh93PFc8s7tIzbsfp36fyrvgyi_jtqXw.png?1792465347",
+            "description": "The Search Results Design tab (1) with the Search Results Page Title - H1 field (2)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187054392/original/Yo4AuHBsqtcv0wobnqg5M36b3oGohauQPg.png?1792465348",
+            "description": "The Classified search results page, whose address uses the URL Permalink (1) and whose heading is the Search Results Page Title (2)."
+        }
+    ]
+}

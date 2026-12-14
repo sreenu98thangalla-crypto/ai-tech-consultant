@@ -1,0 +1,35 @@
+{
+    "title": "How to Post a Coupon",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000002341-how-to-post-a-coupon",
+    "content": "How to Post a Coupon\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000002341\nAccess the Member Dashboard, on the left sidebar find the Coupon post type, click on it to make a new post.\nIMPORTANT:\nIf the Coupons option is not included in the member dashboard, the post needs to be enabled for the membership plan in the post publishing tab:\nFinance » Membership Plans - Post Publishing\nAdd some content to the post, for example a title, description, image and more as explained below:\n1.\nPublish content on the site or save it as a draft.\n2.\nAdd the Title of the Coupon.\n3.\nAdd an image to the Coupon with\nUpload Image\nor\nStock Photos\n. A photo already used on one of the member's other posts can be reused with the\nChoose From My Images\nbutton, which uses the same image file instead of uploading a second copy. It lists only photos from the member's own posts (the newest 60), not files in the Media Manager, and it shows only when the member has a photo on another post.\n4.\nSelect the type of offer for the Coupon.\n5.\nSelect the category for the Coupon.\n6.\nSelect the end date of the Coupon.\n7.\nEnter the\nPromo Code\n.\n8.\nAdd an External Link if necessary.\n9.\nAdd the Company Name\n10.\nAdd the address of the Company or where the Coupon can be used\n11.\nThe Complete address will be auto-populated by typing it in point #10.\n12.\nEnter the keywords that are related to the Coupon.\n13.\nEnter the Description of the Coupon.\nOnce the Coupon has been created, it will display the current Status (Published, Draft, Expired). The number of views and Bookmarks will only show if the correspondent add ons are active on the site. Click\nHere\nto learn more.\nClick on the\nActions\nButton to View, Edit, Clone or Delete the post:\nMember Dashboard Options\nDifferent options are available on this section. For more information, please refer to the image and points shown below:\n1.\nCoupons: Will show all the coupons and display the amount of coupons in the account.\n2.\nAdd a Coupon: Click to add a new coupon. It will not display if the limit of posts has been reached.\n3.\nEntries per page: Click on the dropdown to choose how many entries will show per page (5, 10, 25 or 50 entries).\n4.\nOrder of the Posts on the Page: Newest, Oldest, Updated (First), Updated (Last), Start Date (First), Start Date (Last).\n5.\nFilter by Status: Published, Draft or Expired.\n6.\nFilter by Keyword: Enter a desired keyword to display all coupons that contain it.\nLastly, all Post Types have a designated search results page:\ni.e\nhttp://yourbrilliantdomain.directoryup.com\n/coupons\nNote\n: To enable this post type on a membership plan go to\nFinance » Membership Plans - Post Publishing\n.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963807/original/vs96dp72Xqgewg-e009vFyyf2DdUDo7Pig.png?1795630286",
+            "description": "A member's Coupons page with Coupons in the dashboard sidebar numbered 1 and the New Coupon button numbered 2."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963808/original/PO990S4U9EoAQUe4ptKbK1YM9PYI6IrOFQ.png?1795630288",
+            "description": "The coupon form's photo box with the Choose From My Images button outlined below Upload Image and Stock Photos."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963804/original/QgBLYwmW5LhmG6VDe8YBsN41NaOZs7ICkw.png?1795630280",
+            "description": "The new coupon form with each field numbered to match the steps, including the photo box with Choose From My Images."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963806/original/Knq07u0dkkW_mHML_ss0TZ8St9SlNpLYWg.png?1795630284",
+            "description": "A coupon in the member's Coupons list with its status and view count outlined."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963798/original/co0DmS5f6IiisSbmPj2kYG87uS79IX5yPQ.png?1795630278",
+            "description": "The Actions menu of a coupon open, showing View Post, Edit Post, Clone Post and Delete."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963805/original/53EtwgSVF0Gc5ebfdHArIRq-gz8HHyXd_w.png?1795630283",
+            "description": "The member's Coupons list with the tab, New Coupon, entries per page, sort order, status filter and keyword filter numbered 1 to 6."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188963809/original/zfce7qG9Us-9ASliys1YuPgJErx2wkbjwA.png?1795630289",
+            "description": "The public Coupons search results page with the /coupons address outlined."
+        }
+    ]
+}

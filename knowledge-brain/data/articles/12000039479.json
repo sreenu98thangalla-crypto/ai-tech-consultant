@@ -1,0 +1,75 @@
+{
+    "title": "Export Member Data",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000039479-export-member-data",
+    "content": "Export Member Data\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000039479\nOverview\nThe data for the website’s members is conveniently stored and accessible within the website admin panel. Sometimes it’s necessary to export this data to be used for other purposes.\nThe Export Member Data add-on can quickly export specific member data (email addresses, phone numbers and more) into a .csv file that can downloaded and used with other applications.\nHow To Get This Add-On\nWebsites with the VIP Add-Ons Club automatically have this add-on available:\nJoin The VIP Add-Ons Club\nPurchase Individually:\nExport Member Data Add-On\nUsing the Add-On\nThis tool helps export members with ease. With this tool, one will be able to filter certain members and export the member's information. To use this simply follow these steps:\nIn the admin dashboard go to\nMy Members » Search Members\n. Filter the members if needed, hover over\nList Actions\nand click\nExport List of Current Member Results\nto export the search results:\nSelect the fields to export or simply tick\nSelect All Fields\n, then click\nContinue with Export\n:\nThe whole flow, from\nList Actions\nto\nContinue with Export\n:\nOn the next export, the previously selected fields will be remembered for future exports. These fields will be displayed in\nSelected Fields\n, with the number of selected fields beside the heading:\nImportant Note:\nIf the\nMulti-Location Listing\nAdd-On is active on the site, a field will become available for the admin to select and include them in the export file:\nAll service areas will be included in parenthesis and will be comma separated:\nImportant Note:\nIf the\nMember Credits System\nAdd-On is active and the\nenable_credit_system\nsetting is on, a\nmember_credit_balance\nfield becomes available. It exports each member's current credit balance, and members without a billing record export\n0\n:\nA\nSuccess\npop-up confirms the export, and the file downloads right away as a zip file:\nExport files are deleted after 24 hours.\nEvery export file (members, form inquiries and posts) is kept on the server for 24 hours after it is made and is then deleted automatically, so download it right away.\nOpening Zip Files\nTo unzip a single file or folder, open the zipped folder, then drag the file or folder from the zipped folder to a new location.\nTo unzip all the contents of the zipped folder, press and hold (or right-click) the folder, select Extract All, and then follow the instructions.\nExporting Form Inquiries\nThis add-on also exports the inquiries received through the website's forms to a .csv file.\nTo export the inquiries, go to\nEmails » Forms Inbox\n, hover over\nList Actions\nand click\nExport Current Results\n:\nThe export follows the filters applied to the inbox, and at least one form must be ticked under\nFilter Forms\nfirst; otherwise an\nExport Error\nasks for a filter form option.\nFor example, to export only the inquiries received from one form, open\nFilter Forms\n, tick that form, then click\nList Actions\n»\nExport Current Results\n:\nA confirmation will pop up; click\nYes, Continue\nto create the file:\nA\nSuccess\npop-up confirms that the export is completed, and the file downloads as a zip file that holds the .csv file:\nHow Answers Appear in the Export\nEach form field's column is headed by the question as it reads in the Forms Inbox (for example,\n2. Email\n), not by the field's database name. When two fields on a form ask the same question, the second column has its field name added in parentheses (for example,\n5. Preferred date (tt_second_date)\n), so every heading stays different. A field with no question text is headed by its field name.\nThe form field columns follow the order of the fields on the form. The other columns, such as\ndate_submitted\n,\ninquiry_email\nand\nurl_origin\n, come after them in alphabetical order.\nAnswers to fields of the\nYes or No\ntype export as\nYes\nor\nNo\n, not as 1 or 0. A question that was left unanswered stays blank.\nAnswers to fields of the\nDropdown List\n,\nMultiple Choice Radios\nand\nCheckboxes\ntypes export as the option labels shown on the form, not the database values saved behind each option. Several ticked checkboxes export in one cell, separated by commas (for example,\nTraining, Policy\n), and an option label that contains a comma stays in one cell.\nAn answer that starts with\n=\n,\n+\n,\n-\nor\n@\nis exported with an apostrophe in front of it (for example,\n'@janecarter\n), so a spreadsheet shows the answer as text instead of running it as a formula. Plain numbers such as\n-5\nand phone numbers such as\n+44 20 7946 0000\nexport exactly as typed. The answer itself is unchanged in the Forms Inbox.\nExporting Member Posts\nWith this Add-On it is also possible to export member posts.\n1. Go to\nMy Content » Manage Posts\n, choose the post type under\nSelect Post Type\nand use the available filters to search for the posts:\n2. Hover over the List Actions button and click on\nExport List of Current Results\n:\n3. Select the fields to export or simply Select All Fields and click on Continue with Export:\nOn the next export, the previously selected fields will be remembered for future exports. These fields will be displayed in\nSelected Fields\n, with the number of selected fields beside the heading:\n4. A new pop up will show asking for confirmation, click on\nYes, Continue\n(1) for the download to begin:\n5. A\nSuccess\npop-up confirms that the posts export is completed:\n6. The file downloads as a zip file. Depending on the browser's settings, the browser may first ask where to save it. Open the zip file from the browser's downloads list or the folder it was saved to.\nExport Smart Lists\nThe Export option in Smart Lists allows the list to be downloaded as a CSV file. Member smart list exports match the format used in the standard Search Members export, while exports from inquiries, such as Newsletter Subscribers, include data specific to those submissions.\nMy Members » Smart Lists\nSmart List & Export Functionality for Leads\nSmart List & Export Functionality for Member Reviews",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555628/original/oU-NSUv3PjfV5NmIDD8kWkTHQjRNx3WemA.png?1793214044",
+            "description": "The Search Members page with Search Members marked in the sidebar, List Actions opened and Export List of Current Member Results marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555629/original/QqE_QjODMjEbzgwUteotRaLI9LRKP7TsgA.png?1793214045",
+            "description": "The Export Members window with the Select All Fields checkbox and the Continue with Export button marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555630/original/WL77tsb6WuxLyA33bO6fHJwpyM15LRuXVQ.png?1793214047",
+            "description": "The Export Members window with the Selected Fields heading, showing the number of selected fields, and the list of selected fields marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555637/original/NG5BwxNaWKArBzkKsa2iIj-olSrCh8F5hw.png?1793214051",
+            "description": "The Export Members window with service_areas typed into the field search and the ticked service_areas field marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187035760/original/_YuVG8aEtD09g25MFQAGXn38OBd20QVSeQ.png?1792439338",
+            "description": "The exported member CSV open in a spreadsheet, with the service_areas column showing each member's service areas in parentheses, separated by commas."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555632/original/UREXmP_NYpxXhsA1xOpfuP-5oLqudf5uqA.png?1793214049",
+            "description": "The Export Members window with member_credit_balance typed into the field search and the ticked member_credit_balance field marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555631/original/iYqJUEtOMQsrkBWA__oO015b4kIpuK3KEA.png?1793214048",
+            "description": "The Success pop-up after a member export, reading Your export has downloaded, with a Close Window button."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555576/original/qZ6G4EjyPkPrGh_pos4FS7sD9CLUYSJSsg.png?1793214038",
+            "description": "The Forms Inbox with Forms Inbox marked in the Emails menu, List Actions opened and Export Current Results marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555595/original/Cr3iTF5dvP-owXjLmME3cTQvmGH_MDYvnQ.png?1793214040",
+            "description": "The Forms Inbox with Filter Forms opened and one form, Service Request, ticked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555604/original/BLhluym4Q78TxTQddCuxLlOmqBb5_SnhXQ.png?1793214042",
+            "description": "The Form Inquiries Export confirmation asking Do you want to export the Form Inquiries?, with Yes, Continue marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555605/original/hK-nU7JaPNa6Pw-Mky-gsJJ_YS6nWbKN8w.png?1793214043",
+            "description": "The Success pop-up after a form inquiries export, reading Form inquiries export is completed, with a Close Window button."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555638/original/A9y3R0EWRAlnvID8NEuSjRqAcl6iZAzsYw.png?1793214052",
+            "description": "The Manage Posts page with Manage Posts marked in the My Content menu and the Select Post Type filter marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555639/original/PytqBRttfmAIRj0CBmXNWbbxtwsQMGGarg.png?1793214054",
+            "description": "Manage Posts with List Actions opened and Export List of Current Results marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555643/original/f9PjzPh1wr9nTNVLLDzdl1Pplzqp6X9ttw.png?1793214055",
+            "description": "The Export Job Opening Posts window with the Select All Fields checkbox and the Continue with Export button marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12187555644/original/jx1C8UzDQA8yxdZ55Q7E0kV5CXL4pzJ5Fw.png?1793214056",
+            "description": "The Export Job Opening Posts window with the Selected Fields heading and count, and the list of selected fields, marked."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370614/original/npNE7A6fw2YrUEvu7Rm5av55OmHW0_7OXg.png?1791335124",
+            "description": "The Posts Export confirmation asking Do you want to export these Posts?, with Yes, Continue (1)."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12186370615/original/EDHaBU411Po_SVHRAD4xNJBOwMhKrKT_5A.png?1791335125",
+            "description": "The Success pop-up confirming the posts export is completed, with a Close Window button."
+        }
+    ]
+}

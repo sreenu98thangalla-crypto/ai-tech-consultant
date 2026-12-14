@@ -1,0 +1,15 @@
+{
+    "title": "Settings » General Settings » Social Media Tab",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/5000558389-settings-general-settings-social-media-tab",
+    "content": "Settings » General Settings » Social Media Tab\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/5000558389\nThe\nSocial Media\ntab of the\nGeneral Settings\npage holds the links to the website's own social media pages. Members and visitors can then reach every profile the website has, which links the website to its social media presence.\nOpen it from\nSettings » General Settings\n, then click the\nSocial Media\ntab. All the links are in its\nBrand Social Links\nsection. The layout of the page and how changes are saved are explained in\nSettings » General Settings Tab\n.\nEntering the Links\nPaste the full link to each page, EG\nhttps://www.facebook.com/CompanyFacebook\n. When the link is typed without\nhttps://\n, EG\nwww.facebook.com/CompanyFacebook\n, it is added automatically. Leave a field empty for a social media site the website does not use.\nA link that is not a full web address is not saved, and a message under the field says what to fix:\nRemove the spaces from this link.\nwhen the link contains a space.\nEnter a full link that starts with https:// or http://\nwhen the link is not a web address, EG it has no domain such as facebook.com.\nSocial Media Links\nFacebook\n: EG https://www.facebook.com/CompanyFacebook\nInstagram\n: EG https://www.instagram.com/CompanyInstagram\nYouTube\n: EG https://www.youtube.com/@CompanyYouTube\nTikTok\n: EG https://www.tiktok.com/@name\nLinkedIn\n: EG https://www.linkedin.com/company/CompanyLinkedIn\nX\n(formerly Twitter): EG https://x.com/CompanyX\nWhatsApp\n: EG https://wa.me/1XXXXXXXXXX\nPinterest\n: EG https://www.pinterest.com/CompanyPinterest\nSnapchat\n: EG https://www.snapchat.com/@username\nBlog or RSS Feed\n: a link to the website's blog or RSS feed, EG https://www.yourwebsite.com/blog\nWhere Do These Links Appear?\nEach saved link shows as an icon in the footer of the website. In this example, Facebook, X and Instagram links are saved, next to the email icon:",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188037495/original/lI83CDpWOnJJGDbSludd_i99bHvdiuBAUQ.png?1793985517",
+            "description": "The Social Media tab's Brand Social Links section with the ten link fields numbered 1 to 10."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188037492/original/_913lkGRvkWonZE33ol-4yMkfUZoBt8ZpA.png?1793985516",
+            "description": "The website footer with the email, Facebook, X and Instagram icons framed."
+        }
+    ]
+}

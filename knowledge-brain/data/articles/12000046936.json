@@ -1,0 +1,47 @@
+{
+    "title": "Account Details Section For Members",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000046936-account-details-section-for-members",
+    "content": "Account Details Section For Members\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000046936\nNavigation Path:\nAdmin Dashboard » My Members » Search Members » Actions Dropdown » Account Details\nThe Account Details section is the admin view of a single member's record. It is organized into seven tabs, each covering a different area of the member's data.\nThe seven tabs are:\nOverview\nTransactions\nSubscriptions\nProfile Analytics\nManage Posts\nReviews\nActivity\nOverview\nThe Overview tab is a summary of the member's core account information, organized into the following sections:\nContact Information\n— the member's ID, name, company, phone number, email address and address.\nMembership Information\n— the member's plan, join date, last login and username.\nLead Activity\n— the member's total leads and reviews at a glance.\nInternal Admin Notes\n— any notes entered for this member in the Internal Admin Notes field of the\nQuick Edit Module\n, shown as an\nINTERNAL NOTE\nbox. These notes are visible only to administrators, never to the member or to site visitors.\n⚠ NOTE — Overview Is Read-Only:\nThe fields in the Overview tab cannot be edited from this view; the only link is\nEdit\non an internal note. To change contact or account information, use the Quick Edit module or the member's full Edit Profile section.\nTransactions\nThe Transactions tab shows the member's payment and transaction history. It works like the\nTransaction History\nview under\nFinance\n, filtered to this member's records only.\nThe buttons at the top of the tab are:\nCC Info\n— view and update the credit card on file for the member. It appears when the site's payment gateway supports stored cards. See\nCC Info\n.\nNew Order\n— opens the Create Invoice wizard full screen with this member already selected, to bill the member a one-time invoice or start a subscription. The wizard is described in\nQuick Create Wizard - Create Invoice\n.\nCredits\n— the member's credits. It appears when the credit system is enabled on the site.\nMember's Transactions\n— the member's full list of invoices. It appears once the member has a billing account.\nClicking\nNew Order\nopens the wizard on its first step with the member filled in:\nSubscriptions\nThe Subscriptions tab lists every subscription the member has had. For each one, the\nSubscription History\ntable shows its status, the date it was created, the next payment, the plan with its price and billing cycle, any coupon code used, and a history of its invoices. The\nNew Order\nbutton opens the Create Invoice wizard with the member selected, exactly as on the Transactions tab.\nClicking a coupon code shown on a subscription lists the subscriptions that used that coupon code.\nThe\nActions\nmenu of an active subscription holds two actions:\nEdit Subscription\n— change the member's subscription settings. See\nEdit Subscription\n.\nEnd Subscription\n— stop the subscription. See\nCancel Subscription\n.\n⚠ NOTE — Ended Subscriptions:\nWhen a subscription has ended, its status reads\nEnded\n, its\nNext Payment\nreads\nNone\n, and its history shows the date it ended (and the cancellation reason, when one was given). Its Actions menu shows\nNo action\n.\nProfile Analytics\nThe Profile Analytics tab shows visit statistics for the member's public profile: profile views and post views by month, with yearly totals.\n⚠ ADD-ON REQUIRED — Member Profile Analytics:\nThis tab appears only when both of the following are true:\nThe\nMember Profile Analytics\nadd-on is active on the site.\nThe\nEnable Profile Statistics\nsetting of the member's membership plan (on the plan's\nMember's Dashboard\ntab) is not set to\nDisabled\n. The setting offers\nEnable For Member And Admin\nand\nEnable Only For Admin\n.\nIf either condition is not met, the Profile Analytics tab does not appear for that member.\nManage Posts\nThe Manage Posts tab lists the posts created by the member, including posts that are not yet published. The layout and actions are the same as the\nManage Posts\nview under\nMy Content\n, filtered to this member's posts only.\n⚠ NOTE — Unpublished Content Is Visible Here:\nThis tab shows all of the member's posts whatever their publication status, so unpublished, draft and pending posts appear alongside published ones. It is the best view for reviewing everything a member has posted.\nReviews\nThe Reviews tab lists the reviews site users have submitted for the member's profile. It works like the\nMember Reviews\nview under\nInteractions\n, filtered to this member's reviews only.\n⚠ NOTE — Review Management:\nReviews can be moderated from this tab in the same way as in the Member Reviews section. Moderation here applies only to reviews of this member.\nActivity\nThe Activity tab is a log of the recorded activity for the member, newest first. It works like the site-wide\nActivity Tracker\n, limited to this member's account.\nThe log can include logins, profile updates, invoices, content submissions and other tracked actions for the member.",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165775/original/zeJhOFx2xcYLM6A0gaSGrxxbJ_s1HhmE6w.png?1794260806",
+            "description": "The Search Members list with a member's Actions menu open and Account Details highlighted; the join IP address is blurred."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165778/original/5nr3l-lA0a1cEiMpFKuPKV9cXrVdzXEpVw.png?1794260808",
+            "description": "A member's Overview tab with the seven tabs and the Internal Admin Notes box highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165795/original/qCy53hRoTJoZWidqf62pCxGQXX1HT3wKFg.png?1794260819",
+            "description": "A member's Transactions tab with the New Order button highlighted beside CC Info and Member's Transactions."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165793/original/p2laUx6K8-h0FedhhADlkds9heussQfm1Q.png?1794260818",
+            "description": "The first step of the invoice wizard, Who would you like to bill?, opened full screen with the member Jordan Ellis already selected."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165780/original/fui_zgcFH_utC6FogQ9JC_3FUxdrurQ9pw.png?1794260809",
+            "description": "A member's Subscriptions tab with the Subscription History table and the New Order button highlighted."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165782/original/qJIdQFS140S453VbovcntkyRci47KKedGw.png?1794260811",
+            "description": "A member's Profile Analytics tab showing profile views and post views by month."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165784/original/cLPQU8w0sAbwaArBFCqxcqL4FhiAI0ewtA.png?1794260812",
+            "description": "The Enable Profile Statistics setting on a membership plan's Member's Dashboard tab, set to Enable For Member And Admin."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165786/original/d4ed4EFtvmCw3__xHV51U3rNiLOw2QjQrA.png?1794260813",
+            "description": "A member's Manage Posts tab listing the member's posts."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165791/original/tJlJq1Ho0SFhbZPXTF_Qi6YNgl7iKKdbSg.png?1794260817",
+            "description": "A member's Reviews tab with the Member Reviews filters and an empty review list."
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12188165788/original/P0y-UBCnVua4G5AtmwZ6w9FvhYMRpjeQ1Q.png?1794260815",
+            "description": "A member's Activity tab listing recent activity, with the IP address column blurred."
+        }
+    ]
+}

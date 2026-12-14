@@ -1,0 +1,35 @@
+{
+    "title": "Creating a Landing Page with Froala Tables and Pre-Made Elements",
+    "url": "https://support.brilliantdirectories.com/support/solutions/articles/12000043444-creating-a-landing-page-with-froala-tables-and-pre-made-elements",
+    "content": "Creating a Landing Page with Froala Tables and Pre-Made Elements\nLink:\nhttps://support.brilliantdirectories.com/support/solutions/articles/12000043444\nFollow the instructions below to learn how to create a landing page that looks like this:\n1. Create a new static page. Click on this article for more information >>\nHow to Create a New Static Page\n2. Add a single row using the table option in the\nFroala Editor\n. Add background color and text as desired. In this example, we have used different font sizes of 22 and 16, respectively; also some words are bold:\n3. Drag and drop the pre-made element \"Text with Image Left\" into the static page:\n4. Add the image and text as needed:\n5. Edit the button text and link:\n6. Save the changes:\nYou can also create this page using our integrated AI solutions. See:\n1.\nBD Butler\n2.\nQuick Create Wizard - Create Web Page",
+    "images": [
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819944/original/g92CQJfvPv_l3yX115Sc0L1FYOuJM8CL_g.png?1782143109",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819258/original/Le7mdX6RGftY8NPfsqQEcZDp9OrptPkM2A.png?1782142500",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819500/original/uNAJPVLXvbUdzSly2jVHfjinb6D5v2bEZw.png?1782142715",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819552/original/wWL9RV0gZS31XV8wuJnUeNXCDSUlHdeZ_w.png?1782142751",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819729/original/asEuHFw2YEnSCGm4sJK3EryJtOZM6Fmg7w.png?1782142976",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819767/original/jFsiWctrjxSEAGgUrnGCMlkVwupvJrtnMA.png?1782143019",
+            "description": ""
+        },
+        {
+            "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/12180819843/original/T8cl0pBSqWjvM2izHgx3zVWJoBDzB-OOeg.png?1782143058",
+            "description": ""
+        }
+    ]
+}
